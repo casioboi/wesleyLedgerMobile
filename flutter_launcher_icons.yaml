@@ -1,0 +1,10 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/app_icons/ios/AppIcon-1024.png
+  adaptive_icon_background: assets/branding/app_icons/android/background.png
+  adaptive_icon_foreground: assets/branding/app_icons/android/foreground.png
+  # The foreground artwork already includes mask-safe padding.
+  adaptive_icon_foreground_inset: 0
+  remove_alpha_ios: true
+  min_sdk_android: 21

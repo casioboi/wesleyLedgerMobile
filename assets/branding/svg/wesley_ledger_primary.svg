@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="title desc">
+  <title id="title">Wesley Ledger</title>
+  <desc id="desc">Wesley Ledger open folio mark above the brand name.</desc>
+  <g transform="translate(112 18)">
+    <path fill="#17324D" d="M12 19 34 13c6-1.6 11 1.1 14 7v49l-11-8-8 11-11-10-6 4z"/>
+    <path fill="#AFC4D6" d="m84 19-22-6c-6-1.6-11 1.1-14 7v49l11-8 8 11 11-10 6 4z"/>
+    <path d="M20 30h20M22 39h19" fill="none" stroke="#F7F6F2" stroke-linecap="round" stroke-width="2.4"/>
+    <path d="M76 30H56M74 39H55" fill="none" stroke="#17324D" stroke-linecap="round" stroke-width="2.4"/>
+    <path d="M48 21v35M43.5 26h9" fill="none" stroke="#C5A45D" stroke-linecap="round" stroke-width="2.5"/>
+  </g>
+  <text x="160" y="160" text-anchor="middle" fill="#17324D" font-family="Montserrat, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6">Wesley Ledger</text>
+</svg>
